@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Photos and datasets: too big, and not ours to share. scripts/ rebuilds them
+data/raw/*
+!data/raw/README.md
+!data/raw/coco/
+data/raw/coco/*
+!data/raw/coco/coco_val2017_person_labels.zip
+data/processed/
+
+# Training output. Only the final model is kept
+runs/
+weights/
+models/*
+!models/survivor_v2_yolo26s.pt
+*.cache
+
+# Local only
+archive/
+docs/*.pdf
+_to_delete/

@@ -1,0 +1,5 @@
+# Install PyTorch first, for your graphics card: https://pytorch.org/get-started/locally/
+ultralytics==8.4.155
+opencv-python
+numpy
+Pillow
